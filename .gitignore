@@ -1,0 +1,16 @@
+# Ignore large data files
+data/1_raw/*
+data/2_bronze/*
+data/3_silver/*
+data/4_gold/*
+data/checkpoints/*
+data/live/*
+*.csv
+*.parquet
+
+# Ignore environment and IDE files
+.venv/
+__pycache__/
+.DS_Store
+.idea/
+.vscode/
