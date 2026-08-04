@@ -58,7 +58,7 @@ Plagiarism Score: 5% (Verified via DrillBit).
 
 
 Format: IEEE Standard Research Paper included in documentation.
-+1
+
 
 Novelty: Filed for provisional patent regarding the Distributed Lag-Adaptive Pipeline architecture.
 
