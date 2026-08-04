@@ -64,7 +64,7 @@ Novelty: Filed for provisional patent regarding the Distributed Lag-Adaptive Pip
 
 ---
 
-🚀 How to Run-
+🚀 How to Run
 Start Infrastructure: docker-compose up -d
 
 Install Dependencies: pip install -r requirements.txt
