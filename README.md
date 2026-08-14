@@ -10,7 +10,9 @@
 
 ### **Key Findings**
 * [cite_start]**Macro Dominance:** Market-wide sentiment (Fear & Greed) shows a **48x stronger impact** on price ($r = 0.8634$) than individual tweets ($r = -0.0185$)[cite: 70, 85, 205].
+  
 * [cite_start]**Optimal Lag:** The most reliable "Reaction Window" for macro sentiment is **24 hours**, while micro-sentiment (Twitter) showed negligible correlation across all offsets[cite: 69, 85, 201].
+
 * [cite_start]**Prediction Accuracy:** Our Linear Regression model achieved **66.7% directional accuracy** with an $R^2$ of **0.8782**, explaining nearly 88% of price variance[cite: 70, 176, 214].
 
 ---
